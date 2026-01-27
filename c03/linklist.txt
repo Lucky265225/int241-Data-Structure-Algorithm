@@ -1,0 +1,19 @@
+ classwork #3
+ complexity of list operations: (linked list)
+ 1.Check if the list is empty
+ - O(1) ไม่ว่าจะมีกี่ตัวก็เช็คในครั้งเดียว
+ 2.Get the number of items in the list
+ - O(1) มีการเก็บขนาดไว้อยู่แล้ว
+ 3.Append an item to the list (i.e., add at the end of the list)
+ - O(1) เพิ่ม item เช้าไป ก็แค่ pointer ชี้ไป
+ 4.Prepend an item to the list (i.e., add at the front of the list)
+ - O(1) แค่เปลี่ยน pointer ที่ชี้ไปหา
+ 5.Insert an item at a given position [not beyond the end of the list]
+ - O(n) ต้องไล่ pointer ที่ชี้ต่อกันไปเรื่อยๆ
+ 6.Read the item at a given position
+ - O(n) ต้องไล่ pointer ที่ชี้ต่อกันไปเรื่อยๆ
+ 7.Replace the item at a given position with another item
+ - O(n) ต้องไล่ pointer ที่ชี้ต่อกันไปเรื่อยๆ
+ 8.Delete the item at a given position
+ - O(n) ต้องไล่ pointer ที่ชี้ต่อกันไปเรื่อยๆ
+ for (1) linked list, (2) array list
